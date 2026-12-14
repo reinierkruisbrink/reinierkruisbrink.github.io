@@ -8,7 +8,7 @@ published_date: "2008"
 cover_image_url: "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348772154i/3047952.jpg"
 read_date: "2026"
 date: "2026-11-19"
-my_rating: [1-10]
+my_rating: 8
 synopsis: "A cross-scale exploration of how flow, instability, convection, and collective motion create patterns in fluids and matter."
 tags:
   - "physics"

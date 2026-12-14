@@ -8,7 +8,7 @@ published_date: "2008"
 cover_image_url: "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348773111i/3047953.jpg"
 read_date: "2026"
 date: "2026-12-09"
-my_rating: [1-10]
+my_rating: 9
 synopsis: "An account of the growth, transport, and scaling principles behind branching patterns across nature and networks."
 tags:
   - "physics"

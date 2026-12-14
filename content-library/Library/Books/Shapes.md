@@ -8,7 +8,7 @@ published_date: "2008"
 cover_image_url: "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348771139i/3047954.jpg"
 read_date: "2026"
 date: "2026-11-02"
-my_rating: [1-10]
+my_rating: 8.5
 synopsis: "A study of how physical forces, chemical feedback, and genetic programmes generate biological and natural shapes."
 tags:
   - "physics"
